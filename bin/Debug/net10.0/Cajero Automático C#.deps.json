@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Cajero Automático C#/1.0.0": {
+        "runtime": {
+          "Cajero Automático C#.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cajero Automático C#/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

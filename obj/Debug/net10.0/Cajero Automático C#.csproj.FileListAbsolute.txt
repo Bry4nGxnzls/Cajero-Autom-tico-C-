@@ -1,0 +1,14 @@
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\bin\Debug\net10.0\Cajero Automático C#.exe
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\bin\Debug\net10.0\Cajero Automático C#.deps.json
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\bin\Debug\net10.0\Cajero Automático C#.runtimeconfig.json
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\bin\Debug\net10.0\Cajero Automático C#.dll
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\bin\Debug\net10.0\Cajero Automático C#.pdb
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\Cajero Automático C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\Cajero Automático C#.AssemblyInfoInputs.cache
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\Cajero Automático C#.AssemblyInfo.cs
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\Cajero Automático C#.csproj.CoreCompileInputs.cache
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\Cajero Automático C#.dll
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\refint\Cajero Automático C#.dll
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\Cajero Automático C#.pdb
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\Cajero Automático C#.genruntimeconfig.cache
+C:\Instituto ETP Xavier\Programació\C# Clase\Cajero Automático C#\obj\Debug\net10.0\ref\Cajero Automático C#.dll
